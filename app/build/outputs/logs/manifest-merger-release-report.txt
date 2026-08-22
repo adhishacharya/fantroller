@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-39:12
-INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-39:12
-INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-39:12
-INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-39:12
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:2:1-53:12
 MERGED from [androidx.activity:activity:1.8.2] /home/ghostedsage/.gradle/caches/8.13/transforms/04cb2a0f8700f99c5b890b43f7601b8b/transformed/activity-1.8.2/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-ktx:1.8.2] /home/ghostedsage/.gradle/caches/8.13/transforms/b10b823dd8f84085f61cc435508d0016/transformed/activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material3:material3-android:1.2.0] /home/ghostedsage/.gradle/caches/8.13/transforms/6497f26239e2d1ec0039b3e406714878/transformed/material3-release/AndroidManifest.xml:17:1-22:12
@@ -92,15 +92,27 @@ uses-permission#android.permission.VIBRATE
 ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:16:5-66
 	android:name
 		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:16:22-63
-uses-feature#android.hardware.bluetooth
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:5-87
-	android:required
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:61-84
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:5-77
 	android:name
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:19-60
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:20:5-94
+	android:name
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:20:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:5-77
+	android:name
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:22-74
+uses-feature#android.hardware.bluetooth
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:5-87
+	android:required
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:61-84
+	android:name
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:19-60
 application
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:5-37:19
-INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:5-37:19
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:26:5-51:19
+INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:26:5-51:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
@@ -118,35 +130,49 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ghostedsage/.gradle/c
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:25:9-35
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:31:9-35
 	android:label
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:9-35
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:30:9-35
+	android:roundIcon
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:29:9-54
 	android:icon
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:23:9-56
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:28:9-43
 	android:allowBackup
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:22:9-35
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:27:9-35
 	android:theme
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:26:9-66
-activity#com.fantroller.pad.MainActivity
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:27:9-36:20
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:32:9-66
+service#com.fantroller.pad.service.HidForegroundService
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:9-38:63
+	android:enabled
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:36:13-35
 	android:exported
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:29:13-36
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:37:13-37
+	android:foregroundServiceType
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:38:13-60
+	android:name
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:35:13-57
+activity#com.fantroller.pad.MainActivity
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:40:9-50:20
+	android:screenOrientation
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:43:13-56
+	android:exported
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:42:13-36
 	android:configChanges
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:30:13-87
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:44:13-87
 	android:theme
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:31:13-70
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:45:13-70
 	android:name
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:28:13-41
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:41:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:32:13-35:29
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:46:13-49:29
 action#android.intent.action.MAIN
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:33:17-69
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:47:17-69
 	android:name
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:33:25-66
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:47:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:17-77
+ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:48:17-77
 	android:name
-		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:27-74
+		ADDED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:48:27-74
 uses-sdk
 INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml

@@ -11,6 +11,7 @@ import android.content.Context
 import android.os.Build
 import android.util.Log
 import com.fantroller.pad.controller.GamepadState
+import com.fantroller.pad.service.HidForegroundService
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -67,9 +68,11 @@ class BluetoothHidManager(private val context: Context) {
         override fun onAppStatusChanged(device: BluetoothDevice?, registered: Boolean) {
             Log.d(TAG, "onAppStatusChanged: registered = $registered, device = ${device?.name}")
             isAppRegistered = registered
+
             if (registered) {
                 val paired = getPairedDevices()
                 _connectionState.value = HidConnectionState.Registered(paired)
+                HidForegroundService.start(context)
             } else {
                 _connectionState.value = HidConnectionState.Error("HID App registration failed")
             }
@@ -82,6 +85,7 @@ class BluetoothHidManager(private val context: Context) {
                 BluetoothProfile.STATE_CONNECTED -> {
                     connectedDevice = device
                     _connectionState.value = HidConnectionState.Connected(device)
+                    HidForegroundService.start(context)
                 }
                 BluetoothProfile.STATE_CONNECTING -> {
                     _connectionState.value = HidConnectionState.Connecting(device)

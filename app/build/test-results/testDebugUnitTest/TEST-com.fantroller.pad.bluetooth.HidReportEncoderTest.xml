@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.fantroller.pad.bluetooth.HidReportEncoderTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-08-01T06:38:01.194Z" hostname="archlinux" time="0.006">
+<testsuite name="com.fantroller.pad.bluetooth.HidReportEncoderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-02T06:32:18.009Z" hostname="archlinux" time="0.006">
   <properties/>
-  <testcase name="testButtonAAndBEncoding" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.005"/>
-  <testcase name="testAnalogSticksAndTriggersEncoding" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.0"/>
-  <testcase name="testButtonSelectAndStartEncoding" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.0"/>
-  <testcase name="testNeutralStateEncoding" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.0"/>
+  <testcase name="testButtonBitmaskEncoding" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.005"/>
+  <testcase name="testDefaultGamepadStateEncodesToNeutralReport" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.0"/>
+  <testcase name="testAnalogSticksAndTriggersScaling" classname="com.fantroller.pad.bluetooth.HidReportEncoderTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

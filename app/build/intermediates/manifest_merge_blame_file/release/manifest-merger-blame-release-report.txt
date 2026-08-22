@@ -47,127 +47,153 @@
 30-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:16:5-66
 30-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:16:22-63
 31
-32    <!-- Hardware feature requirements -->
-33    <uses-feature
-33-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:5-87
-34        android:name="android.hardware.bluetooth"
-34-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:19-60
-35        android:required="true" />
-35-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:61-84
+32    <!-- Foreground Service permissions for background execution -->
+33    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+33-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:5-77
+33-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:19:22-74
+34    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+34-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:20:5-94
+34-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:20:22-91
+35    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+35-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:5-77
+35-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:22-74
 36
-37    <permission
-37-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
-38        android:name="com.fantroller.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-38-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
-39        android:protectionLevel="signature" />
-39-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
-40
-41    <uses-permission android:name="com.fantroller.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-41-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
-41-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
-42
-43    <application
-43-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:21:5-37:19
-44        android:allowBackup="true"
-44-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:22:9-35
-45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-45-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
-46        android:extractNativeLibs="false"
-47        android:icon="@drawable/ic_launcher_foreground"
-47-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:23:9-56
-48        android:label="Fantroller"
-48-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:9-35
-49        android:supportsRtl="true"
-49-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:25:9-35
-50        android:theme="@android:style/Theme.Material.NoActionBar" >
-50-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:26:9-66
-51        <activity
-51-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:27:9-36:20
-52            android:name="com.fantroller.pad.MainActivity"
-52-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:28:13-41
-53            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
-53-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:30:13-87
-54            android:exported="true"
-54-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:29:13-36
-55            android:theme="@android:style/Theme.Material.NoActionBar" >
-55-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:31:13-70
-56            <intent-filter>
-56-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:32:13-35:29
-57                <action android:name="android.intent.action.MAIN" />
-57-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:33:17-69
-57-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:33:25-66
-58
-59                <category android:name="android.intent.category.LAUNCHER" />
-59-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:17-77
-59-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:27-74
-60            </intent-filter>
-61        </activity>
+37    <!-- Hardware feature requirements -->
+38    <uses-feature
+38-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:5-87
+39        android:name="android.hardware.bluetooth"
+39-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:19-60
+40        android:required="true" />
+40-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:24:61-84
+41
+42    <permission
+42-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+43        android:name="com.fantroller.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+43-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+44        android:protectionLevel="signature" />
+44-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+45
+46    <uses-permission android:name="com.fantroller.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+46-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+46-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+47
+48    <application
+48-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:26:5-51:19
+49        android:allowBackup="true"
+49-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:27:9-35
+50        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+50-->[androidx.core:core:1.12.0] /home/ghostedsage/.gradle/caches/8.13/transforms/68e0bc3f7e52679be18ac1c2a1a2531f/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+51        android:extractNativeLibs="false"
+52        android:icon="@mipmap/ic_launcher"
+52-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:28:9-43
+53        android:label="Fantroller"
+53-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:30:9-35
+54        android:roundIcon="@mipmap/ic_launcher_round"
+54-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:29:9-54
+55        android:supportsRtl="true"
+55-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:31:9-35
+56        android:theme="@android:style/Theme.Material.NoActionBar" >
+56-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:32:9-66
+57        <service
+57-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:34:9-38:63
+58            android:name="com.fantroller.pad.service.HidForegroundService"
+58-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:35:13-57
+59            android:enabled="true"
+59-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:36:13-35
+60            android:exported="false"
+60-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:37:13-37
+61            android:foregroundServiceType="connectedDevice" />
+61-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:38:13-60
 62
-63        <provider
-63-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-64            android:name="androidx.startup.InitializationProvider"
-64-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-65            android:authorities="com.fantroller.pad.androidx-startup"
-65-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
-66            android:exported="false" >
-66-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
-67            <meta-data
-67-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-68                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-68-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
-69                android:value="androidx.startup" />
-69-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
-70            <meta-data
-70-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
-71                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-71-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
-72                android:value="androidx.startup" />
-72-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
-73            <meta-data
-73-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-74                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-74-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-75                android:value="androidx.startup" />
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-76        </provider>
-77
-78        <receiver
-78-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-79            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-80            android:directBootAware="false"
-80-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-81            android:enabled="true"
-81-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-82            android:exported="true"
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-83            android:permission="android.permission.DUMP" >
-83-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-84            <intent-filter>
-84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-85                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-86            </intent-filter>
-87            <intent-filter>
-87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-88                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-89            </intent-filter>
-90            <intent-filter>
-90-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-91                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-92            </intent-filter>
-93            <intent-filter>
-93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-94                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-95            </intent-filter>
-96        </receiver>
-97    </application>
-98
-99</manifest>
+63        <activity
+63-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:40:9-50:20
+64            android:name="com.fantroller.pad.MainActivity"
+64-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:41:13-41
+65            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+65-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:44:13-87
+66            android:exported="true"
+66-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:42:13-36
+67            android:screenOrientation="sensorLandscape"
+67-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:43:13-56
+68            android:theme="@android:style/Theme.Material.NoActionBar" >
+68-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:45:13-70
+69            <intent-filter>
+69-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:46:13-49:29
+70                <action android:name="android.intent.action.MAIN" />
+70-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:47:17-69
+70-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:47:25-66
+71
+72                <category android:name="android.intent.category.LAUNCHER" />
+72-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:48:17-77
+72-->/home/ghostedsage/Desktop/adish/fantroller/app/src/main/AndroidManifest.xml:48:27-74
+73            </intent-filter>
+74        </activity>
+75
+76        <provider
+76-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+78            android:authorities="com.fantroller.pad.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/635fbe5a5bdef2e9b6f8ec8268baae61/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/ghostedsage/.gradle/caches/8.13/transforms/5d04a3f1b312750c743c2382d852dd55/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/ghostedsage/.gradle/caches/8.13/transforms/9239f46cd8b2d7698d4ef00efff94897/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

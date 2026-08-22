@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -27,11 +28,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Bluetooth
 import androidx.compose.material.icons.filled.BluetoothConnected
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Error
 import androidx.compose.material.icons.filled.Gamepad
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -61,7 +64,9 @@ import com.fantroller.pad.ui.theme.TextSecondary
 @Composable
 fun Phase1Screen(
     hidManager: BluetoothHidManager,
-    onRequestPermissions: () -> Unit
+    onRequestPermissions: () -> Unit,
+    onOpenGamepad: () -> Unit = {},
+    onOpenSettings: () -> Unit = {}
 ) {
     val connectionState by hidManager.connectionState.collectAsState()
     var currentGamepadState by remember { mutableStateOf(GamepadState()) }
@@ -74,29 +79,41 @@ fun Phase1Screen(
             .padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // Header Title
+        // Header Title & Back Button
         Row(
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(vertical = 12.dp)
         ) {
+            Button(
+                onClick = onOpenGamepad,
+                colors = ButtonDefaults.buttonColors(containerColor = SlateCard),
+                shape = RoundedCornerShape(8.dp)
+            ) {
+                Icon(
+                    imageVector = androidx.compose.material.icons.Icons.AutoMirrored.Filled.ArrowBack,
+                    contentDescription = "Back",
+                    tint = Color.White
+                )
+            }
+            Spacer(modifier = Modifier.width(12.dp))
             Icon(
-                imageVector = Icons.Default.Gamepad,
+                imageVector = Icons.Default.BluetoothConnected,
                 contentDescription = null,
                 tint = NeonCyan,
-                modifier = Modifier.size(32.dp)
+                modifier = Modifier.size(28.dp)
             )
-            Spacer(modifier = Modifier.size(12.dp))
+            Spacer(modifier = Modifier.width(10.dp))
             Column {
                 Text(
-                    text = "FANTROLLER",
-                    style = MaterialTheme.typography.titleLarge,
+                    text = "DEVICE CONNECTION",
+                    style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     color = Color.White
                 )
                 Text(
-                    text = "Phase 1 - Bluetooth HID Prototype",
+                    text = "Pair & Connect Bluetooth Host",
                     style = MaterialTheme.typography.bodySmall,
                     color = TextSecondary
                 )
@@ -110,6 +127,33 @@ fun Phase1Screen(
             state = connectionState,
             onRequestPermissions = onRequestPermissions
         )
+
+        Spacer(modifier = Modifier.height(12.dp))
+
+        // Navigation Action Buttons Bar
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Button(
+                onClick = onOpenGamepad,
+                colors = ButtonDefaults.buttonColors(containerColor = NeonCyan),
+                shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.weight(1f)
+            ) {
+                Icon(imageVector = Icons.Default.Gamepad, contentDescription = null, tint = Color.Black)
+                Spacer(modifier = Modifier.size(8.dp))
+                Text("VIRTUAL GAMEPAD", color = Color.Black, fontWeight = FontWeight.Bold)
+            }
+
+            Button(
+                onClick = onOpenSettings,
+                colors = ButtonDefaults.buttonColors(containerColor = SlateCard),
+                shape = RoundedCornerShape(10.dp)
+            ) {
+                Icon(imageVector = Icons.Default.Settings, contentDescription = null, tint = Color.White)
+            }
+        }
 
         Spacer(modifier = Modifier.height(16.dp))
 

@@ -29,6 +29,11 @@
     <!-- Vibration / Haptics -->
     <uses-permission android:name="android.permission.VIBRATE" />
 
+    <!-- Foreground Service permissions for background execution -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <!-- Hardware feature requirements -->
     <uses-feature
         android:name="android.hardware.bluetooth"
@@ -45,14 +50,22 @@
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:debuggable="true"
         android:extractNativeLibs="false"
-        android:icon="@drawable/ic_launcher_foreground"
+        android:icon="@mipmap/ic_launcher"
         android:label="Fantroller"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar" >
+        <service
+            android:name="com.fantroller.pad.service.HidForegroundService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
         <activity
             android:name="com.fantroller.pad.MainActivity"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
+            android:screenOrientation="sensorLandscape"
             android:theme="@android:style/Theme.Material.NoActionBar" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
